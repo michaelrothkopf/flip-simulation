@@ -1,0 +1,7 @@
+simulation:
+  rounds: 100
+  players:
+    random: 3
+    single: 2
+    deep.2: 1
+    deep.4: 1
